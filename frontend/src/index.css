@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: 22 198 13; /* A nice green for food delivery */
+    --background: 255 255 255;
+    --foreground: 15 23 42;
+  }
+  
+  .dark {
+    --primary: 22 198 13;
+    --background: 15 23 42;
+    --foreground: 248 250 252;
+  }
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-family: 'Inter', system-ui, sans-serif;
+}
